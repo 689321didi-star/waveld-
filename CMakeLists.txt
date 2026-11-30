@@ -1,13 +1,24 @@
 cmake_minimum_required(VERSION 3.20)
 project(wave3d_v2 LANGUAGES C CXX)
 
-option(WAVE3D_ENABLE_CUDA "Enable CUDA/OpenGL interoperability" OFF)
+# Select the GPU here: "5060" or "2080ti".
+# A preset or -DWAVE3D_GPU=... takes precedence over this default.
+if(NOT DEFINED WAVE3D_GPU)
+    set(WAVE3D_GPU "5060")
+endif()
+
+option(WAVE3D_ENABLE_CUDA "Enable CUDA/OpenGL interoperability" ON)
 option(WAVE3D_APP_FP32_PROPAGATION "Explicitly link the application to the experimental FP32 solver" OFF)
 if(WAVE3D_ENABLE_CUDA)
-    # RTX 5060 requires Blackwell support (CUDA Toolkit 12.8 or newer).
-    if(NOT DEFINED CMAKE_CUDA_ARCHITECTURES)
-        set(CMAKE_CUDA_ARCHITECTURES 120)
+    # GPU selection is authoritative, including when reconfiguring an old tree.
+    if(WAVE3D_GPU STREQUAL "5060")
+        set(CMAKE_CUDA_ARCHITECTURES 120 CACHE STRING "CUDA architecture selected by WAVE3D_GPU" FORCE)
+    elseif(WAVE3D_GPU STREQUAL "2080ti")
+        set(CMAKE_CUDA_ARCHITECTURES 75 CACHE STRING "CUDA architecture selected by WAVE3D_GPU" FORCE)
+    else()
+        message(FATAL_ERROR "WAVE3D_GPU must be 5060 or 2080ti; got '${WAVE3D_GPU}'")
     endif()
+    message(STATUS "Wave3D GPU: ${WAVE3D_GPU}; CUDA architecture: ${CMAKE_CUDA_ARCHITECTURES}")
     enable_language(CUDA)
     find_package(CUDAToolkit 12.8 REQUIRED)
 endif()

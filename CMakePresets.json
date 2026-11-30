@@ -2,33 +2,34 @@
   "version": 3,
   "configurePresets": [
     {
-      "name": "windows-cuda",
-      "displayName": "Windows x64 CUDA interop",
+      "name": "windows-cuda-5060",
+      "displayName": "RTX 5060",
       "generator": "Visual Studio 17 2022",
       "architecture": "x64",
-      "toolset": "cuda=C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.8",
-      "binaryDir": "${sourceDir}/build-windows-cuda",
+      "toolset": "cuda=12.8",
+      "binaryDir": "${sourceDir}/build-windows-cuda-5060",
       "cacheVariables": {
         "WAVE3D_ENABLE_CUDA": "ON",
-        "CMAKE_CUDA_ARCHITECTURES": "120",
+        "WAVE3D_GPU": "5060",
         "BUILD_TESTING": "ON"
       }
     },
     {
-      "name": "windows-ui",
-      "inherits": "windows-cuda",
-      "toolset": "",
-      "displayName": "Windows x64 UI only",
-      "binaryDir": "${sourceDir}/build-windows-ui",
-      "cacheVariables": {"WAVE3D_ENABLE_CUDA": "OFF"}
+      "name": "windows-cuda-2080ti",
+      "displayName": "RTX 2080 Ti",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "x64",
+      "toolset": "cuda=12.8",
+      "binaryDir": "${sourceDir}/build-windows-cuda-2080ti",
+      "cacheVariables": {
+        "WAVE3D_ENABLE_CUDA": "ON",
+        "WAVE3D_GPU": "2080ti",
+        "BUILD_TESTING": "ON"
+      }
     }
   ],
   "buildPresets": [
-    {"name": "windows-cuda", "configurePreset": "windows-cuda", "configuration": "Release"},
-    {"name": "windows-ui", "configurePreset": "windows-ui", "configuration": "Release"}
-  ],
-  "testPresets": [
-    {"name": "windows-cuda", "configurePreset": "windows-cuda", "configuration": "Release",
-     "output": {"outputOnFailure": true}, "execution": {"noTestsAction": "error"}}
+    {"name": "windows-cuda-5060", "configurePreset": "windows-cuda-5060", "configuration": "Release"},
+    {"name": "windows-cuda-2080ti", "configurePreset": "windows-cuda-2080ti", "configuration": "Release"}
   ]
 }
