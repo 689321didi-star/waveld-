@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/nem0/LumixEngine",
+  "commit": "9b2f82eeb5607a99b536ff48445618472fec99f5",
+  "adapted_from": [
+    "src/editor/settings.cpp::Theme_Lumix",
+    "data/studio_default.ini",
+    "external/imgui/imgui_user.inl::IconButton/ToolbarButton",
+    "src/editor/utils.cpp::Action::toolbarButton"
+  ],
+  "license": "MIT",
+  "notes": "Only theme values and minimal independent button behavior; no engine code/framework imported."
+}

@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "import_date": "2026-11-10",
+  "imgui_version": "1.92.6 WIP",
+  "imgui_version_num": 19251,
+  "libraries": [
+    {
+      "name": "imgui-knobs",
+      "repository": "https://github.com/altschuler/imgui-knobs",
+      "commit": "6b4b5923129c1e8fa4cd30f8c59439643d44f22f",
+      "license": "MIT",
+      "directory": "third_party/imgui-knobs",
+      "local_patches": [],
+      "files": [
+        {
+          "path": "imgui-knobs.cpp",
+          "sha256": "240b0f24b87e36df94dc70e33efd35dcf9d27abd242b00e1d6b20a00fabd06bb"
+        },
+        {
+          "path": "imgui-knobs.h",
+          "sha256": "0a0a7fa8fe77c7463a39d6a4143e894c155cf844c11aaab4d7691ca3d3cc2500"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "12595a783cc0e77e3f89b4ceade29d799fd227a2e5bfe96e5fa2751c67ca96c6"
+        }
+      ]
+    },
+    {
+      "name": "imgui_toggle",
+      "repository": "https://github.com/cmdwtf/imgui_toggle",
+      "commit": "7c8898099a7ed84946dcaefd910e2ef983494fa1",
+      "license": "ISC",
+      "directory": "third_party/imgui_toggle",
+      "local_patches": [],
+      "files": [
+        {
+          "path": "imgui_offset_rect.h",
+          "sha256": "089392ae1e7d87c8b2d6dd68c2acb0027a61fbf6c2c9e042af77866ee1d1fae7"
+        },
+        {
+          "path": "imgui_toggle.cpp",
+          "sha256": "5129f77ec343daead4e30e67eaa7275264bb193a473c51bb5e4f4c928420727a"
+        },
+        {
+          "path": "imgui_toggle.h",
+          "sha256": "96cc6eb555c1f48b4666cc664dc89a1914498e7b5f1cfa6eacb124e15406551c"
+        },
+        {
+          "path": "imgui_toggle_math.h",
+          "sha256": "8e6c16a210b85e1303b4d8442bb664a4fa8e8ac3af92c4125b50c84a8484cc98"
+        },
+        {
+          "path": "imgui_toggle_palette.cpp",
+          "sha256": "dbe33c406c194b46a0e7ce59cd434a981ebdfe828c7efe14569c5faf3044b20a"
+        },
+        {
+          "path": "imgui_toggle_palette.h",
+          "sha256": "47830c8ff9d9f816c84cc761171921b4657cd3a67ec965b13aaf2dc65044524e"
+        },
+        {
+          "path": "imgui_toggle_presets.cpp",
+          "sha256": "be87a952afa0f4027c74667e441559986e3a241c609dd9aec1dffdeda613686d"
+        },
+        {
+          "path": "imgui_toggle_presets.h",
+          "sha256": "e426a6541a57bc943432d9a10adfa306f8843c9acdf715f74c5e187a7fd208a6"
+        },
+        {
+          "path": "imgui_toggle_renderer.cpp",
+          "sha256": "626fee8e79bce0b1ee984f81090e016d715560276ad7f4338991cf48401fad1b"
+        },
+        {
+          "path": "imgui_toggle_renderer.h",
+          "sha256": "b26f84919f26284f792918e86e3cc46c4ef476d949be8a8aed99b9518a7aaa52"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "71ea9c1b720041591054214974430a0e3120cf5264f5fdd488fadbba9ab339ed"
+        }
+      ]
+    },
+    {
+      "name": "ImGuizmo",
+      "repository": "https://github.com/CedricGuillemet/ImGuizmo",
+      "commit": "105e4fde45e4e74aae8973d98750820ef7aca7e2",
+      "license": "MIT",
+      "directory": "third_party/ImGuizmo",
+      "local_patches": [],
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "b957968be18bbc4fde7705cfcbda10bea1a71614e62361ace0473bb97dd0b700"
+        },
+        {
+          "path": "src/GraphEditor.cpp",
+          "sha256": "4624843eeeacd80aaf9fea90c1fc0637d365ec87fef93e3c56a92a2f1e77ef44"
+        },
+        {
+          "path": "src/GraphEditor.h",
+          "sha256": "d6ff6098832eba4797b040ac3bfbde8f0ddb788dee05ed029a4e77813026fc46"
+        },
+        {
+          "path": "src/ImCurveEdit.cpp",
+          "sha256": "055597bff482369dcd397cc23d72b13f113dc9c34486e6cdf9f219b69965f944"
+        },
+        {
+          "path": "src/ImCurveEdit.h",
+          "sha256": "8a1f7ea8b8050b29b6934bacf81cb91601b1cf8c9eb89bbadf255d0e57ac5c19"
+        },
+        {
+          "path": "src/ImGradient.cpp",
+          "sha256": "ccfeaaabfcf9278b28bbf7ecb4eec9cd15f5258491f9512e7ef52e73bdab3a42"
+        },
+        {
+          "path": "src/ImGradient.h",
+          "sha256": "45c6b3062240526ba5f771746b3a5777cdf204f2cd7c2331b26e02019374a75f"
+        },
+        {
+          "path": "src/ImGuizmo.cpp",
+          "sha256": "ca7112cef944d20c47e352b351bd5f9936e9378fcd20bfbf12bc4d6ea2de1544"
+        },
+        {
+          "path": "src/ImGuizmo.h",
+          "sha256": "364b73d46f457ca09293cfc63a66fbbbe9b2e75f981d7afd6dc458ac80d5dba6"
+        },
+        {
+          "path": "src/ImLightRig.h",
+          "sha256": "d87d3e5383992bb2c4ff787011a86cfdd27d5805791f41311da64a0ade62a452"
+        },
+        {
+          "path": "src/ImSequencer.cpp",
+          "sha256": "cd5f985a30a704f120d69d17f28742d83c46ee47ea070d1bc924feed4c636dc7"
+        },
+        {
+          "path": "src/ImSequencer.h",
+          "sha256": "fd4461a181200a7239e4ac40ca6391d1e2e2eb6154fa90d7ef9922ae13d129fc"
+        },
+        {
+          "path": "src/ImVectorEditor.cpp",
+          "sha256": "c28c8d341e8437ae884010778b716a6d6314950073fb649f75d0db1a7137136c"
+        },
+        {
+          "path": "src/ImVectorEditor.h",
+          "sha256": "aa080a0c7031cad0208bde4ef96c31c551efee7df2b120101a699020aac8481b"
+        },
+        {
+          "path": "src/ImZoomSlider.h",
+          "sha256": "c94e3542f060f2235f1130d3320d16d4c2428c7181201b2779f0e4b3d91a03a3"
+        }
+      ]
+    },
+    {
+      "name": "imspinner",
+      "repository": "https://github.com/dalerank/imspinner",
+      "commit": "8a4e32433f4bfde358db761aec345823c342121c",
+      "license": "MIT",
+      "directory": "third_party/imspinner",
+      "local_patches": [],
+      "files": [
+        {
+          "path": "imspinner.h",
+          "sha256": "34bcb7f53c98a6839bf8324b9b72056f2bc0fc59c2dc4835d2abd6bf13b73b9e"
+        },
+        {
+          "path": "imspinner_bars.h",
+          "sha256": "e928cde971f17667a8897bcd7e4f970d48c5cd30f190742bc354e97b76851a32"
+        },
+        {
+          "path": "imspinner_compat.h",
+          "sha256": "eeadef4c5c4e2c74c9a7b391592d696b7052098824a9ffefb305b426ca9c715d"
+        },
+        {
+          "path": "imspinner_demo.h",
+          "sha256": "a26b104aba91fabc3f82c3acb44ba90594b38f7cf3dacc7b47a2e5da1a5c3916"
+        },
+        {
+          "path": "imspinner_dots.h",
+          "sha256": "2c369fe4f7486373a16df5925994525a053837efa9c28d9f86b4498b555f8e44"
+        },
+        {
+          "path": "imspinner_shapes.h",
+          "sha256": "56cca65517e7315f281b46985854ac343796de2547aeb3d37e596cc73b6ed200"
+        },
+        {
+          "path": "imspinner_text.h",
+          "sha256": "dbbb312863e6c6e9868496c2079ad0a2aa89cd26bab1cf2b322e5bd558fa26c5"
+        },
+        {
+          "path": "LICENSE.txt",
+          "sha256": "04a2af58e7e5fba3182afd5fcefc368b927821b9214dc6aa040e2477056f6bcf"
+        }
+      ]
+    }
+  ]
+}

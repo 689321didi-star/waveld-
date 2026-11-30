@@ -1,0 +1,9 @@
+{
+  "font": "Font Awesome 5 Free Solid",
+  "version": "5.13.0",
+  "source": "https://github.com/nem0/LumixEngine/blob/9b2f82eeb5607a99b536ff48445618472fec99f5/data/editor/fonts/fa-solid-900.ttf",
+  "license": "OFL-1.1",
+  "sha256": "5c13caa17dbfce55cd0afe4b4dcf7fbe26ab783fce15f17dde44fa6b52bcb36c",
+  "modified": false,
+  "ofl_text_reference": "https://openfontlicense.org/open-font-license-official-text/"
+}

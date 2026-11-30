@@ -1,0 +1,49 @@
+Wave3DConfig 4
+model ""
+nx 96
+ny 96
+nz 96
+pml 12
+steps 1800
+batch 8
+spacing 10
+dt_ms 0.25
+free_top 0
+automatic_dt 0
+preset 0
+interface_depth 0.5
+radius 0.2
+dip 0.25
+moment 100000000000
+frequency 20
+delay 0.06
+mechanism 0
+strike 0
+source_dip 45
+rake 0
+rx 3
+ry 1
+shots 1
+shot_dx 10
+material 3000 1500 2200
+layer 4000 2200 2500
+source 200 475 475
+receiver_origin 710 475 475
+receiver_spacing 60 10
+coordinate_units metres
+output_mode 0
+output_stride 1
+output_interval_s 0
+output_target_samples 0
+shot_rows 1
+shot_dy 10
+world_origin 0 0
+cmp_bin 10 10
+sequence_output 2
+grid_min_axis 12 12 12
+grid_max_axis 67108864 67108864 67108864
+grid_min_points 1728
+grid_max_points 67108864
+custom_model 1
+region_count 1
+region_0 "Fast inclusion" 2 1 0 36 30 30 60 66 66 0 0 0 4200 2300 2500 4200 2300 2500

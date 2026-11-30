@@ -1,0 +1,32 @@
+Wave3DConfig 1
+model ""
+nx 96
+ny 96
+nz 96
+pml 12
+steps 1280
+batch 8
+spacing 10
+dt_ms 0.25
+free_top 0
+automatic_dt 0
+preset 0
+interface_depth 0.5
+radius 0.2
+dip 0.25
+moment 100000000000
+frequency 20
+delay 0.06
+mechanism 1
+strike 0
+source_dip 90
+rake 0
+rx 2
+ry 1
+shots 1
+shot_dx 10
+material 3000 1500 2200
+layer 4000 2200 2500
+source 475 475 475
+receiver_origin 595 475 475
+receiver_spacing 120 10

@@ -1,0 +1,50 @@
+Wave3DConfig 4
+model ""
+nx 202
+ny 160
+nz 200
+pml 16
+steps 3000
+batch 8
+spacing 10
+dt_ms 0.5
+free_top 1
+automatic_dt 0
+preset 0
+interface_depth 0.5
+radius 0.2
+dip 0.25
+moment 100000000000
+frequency 12
+delay 0.1
+mechanism 0
+strike 0
+source_dip 45
+rake 90
+rx 200
+ry 5
+shots 1
+shot_dx 10
+material 3000 1500 2200
+layer 3600 2000 2400
+source 500 795 250
+receiver_origin 10 400 20
+receiver_spacing 10 200
+coordinate_units metres
+output_mode 0
+output_stride 1
+output_interval_s 0
+output_target_samples 0
+shot_rows 1
+shot_dy 10
+world_origin 0 0
+cmp_bin 10 10
+sequence_output 2
+grid_min_axis 12 12 12
+grid_max_axis 67108864 67108864 67108864
+grid_min_points 1728
+grid_max_points 67108864
+custom_model 1
+region_count 2
+region_0 "Middle" 0 1 0 0 0 80 201 159 1000 0 0 0 3600 2000 2400 3600 2000 2400
+region_1 "Lower" 0 1 0 0 0 140 201 159 1000 0 0 0 4200 2400 2550 4200 2400 2550
