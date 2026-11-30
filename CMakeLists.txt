@@ -27,6 +27,7 @@ set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
+option(BUILD_TESTING "Build local tests (requires the ignored tests directory)" OFF)
 include(CTest)
 option(WAVE3D_TRI_ONLY "Build headless TRI and its CUDA backend without workbench dependencies" OFF)
 if(WAVE3D_TRI_ONLY)

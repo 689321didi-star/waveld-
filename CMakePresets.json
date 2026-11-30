@@ -11,7 +11,7 @@
       "cacheVariables": {
         "WAVE3D_ENABLE_CUDA": "ON",
         "WAVE3D_GPU": "5060",
-        "BUILD_TESTING": "ON"
+        "BUILD_TESTING": "OFF"
       }
     },
     {
@@ -24,7 +24,7 @@
       "cacheVariables": {
         "WAVE3D_ENABLE_CUDA": "ON",
         "WAVE3D_GPU": "2080ti",
-        "BUILD_TESTING": "ON"
+        "BUILD_TESTING": "OFF"
       }
     }
   ],

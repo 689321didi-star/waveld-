@@ -112,4 +112,12 @@ cmake --build build-windows --config Release --parallel
 | `no kernel image is available for execution on the device` | 检查显卡参数与实际设备是否一致，重新配置并构建。 |
 | 缺少 NumPy 或 Matplotlib | 在科研绘图实际使用的 Python 环境中安装 requirements。 |
 
-主工作台在默认配置下启用 CUDA。独立 RTM 和测试工程未随此次调整，分别参考各自目录说明。当前环境尚未完成两种显卡上的实际编译运行验证。
+主工作台默认启用 CUDA，默认关闭测试构建。`tests/` 和 `rtm_test/` 已加入 `.gitignore`，本地文件保留，但新机器 clone 后不包含这些目录；主程序构建不依赖它们。
+
+如果已有构建目录缓存了 `BUILD_TESTING=ON`，执行一次以下命令关闭测试，再正常编译：
+
+```powershell
+cmake -S . -B build-windows -DBUILD_TESTING=OFF
+```
+
+当前环境尚未完成两种显卡上的实际编译运行验证。

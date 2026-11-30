@@ -1,4 +1,4 @@
-# 根目录只纳入源码、可复现的构建和测试输入，以及项目配套说明。
+# 根目录只纳入主程序源码、构建配置及项目配套说明。
 /*
 !/.gitignore
 !/README.md
@@ -8,15 +8,17 @@
 !/cmake/
 !/include/
 !/src/
-!/tests/
 !/tools/
 !/third_party/
 !/examples/
-!/rtm_test/
 !/docs/
 /docs/*
 !/docs/Wave3D_Parameter_Editor_Lumix_Guide.md
 !/docs/MODEL_SEGY.md
+
+# 本地测试及独立 RTM 实验，不纳入版本控制。
+/tests/
+/rtm_test/
 
 # 编译目录、CMake 与 IDE 生成文件。
 build/
